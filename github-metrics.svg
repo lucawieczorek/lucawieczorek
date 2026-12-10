@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -83,7 +83,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1413 Commits
+                            1416 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -371,18 +371,8 @@
                             <div class="entry">
                                 <span class="value">1</span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                25
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                26
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 27
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -439,6 +429,16 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 8
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                9
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 2.5px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                10
                             </div>
                         </div>
                     </section>
@@ -448,18 +448,8 @@
                             <div class="entry">
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                25
-                                <div class="bottom">Nov.</div>
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
-                                26
-                            </div>
-                            <div class="entry">
-                                <span class="value"></span>
-                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 27
+                                <div class="bottom">Nov.</div>
                             </div>
                             <div class="entry">
                                 <span class="value"></span>
@@ -516,6 +506,16 @@
                                 <span class="value"></span>
                                 <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
                                 8
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                9
+                            </div>
+                            <div class="entry">
+                                <span class="value"></span>
+                                <div class="bar" style="height: 0px; background-color: var(--color-calendar-graph-day-L0-bg)"></div>
+                                10
                             </div>
                         </div>
                     </section>
@@ -541,7 +541,7 @@
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAABXElEQVR4nGMQFhanOmIYNVR4NEyFR5OUODwQhKTkBNS0BaUVBFQ0+fVMBJQ1hEQl+U2shMSlBWWVBBVUBOWVBeWVSctRAspqrN1tHIW57FXl7DXVTAvnsFeUcOQX8No5sFeWchTkciYl8ri6kZxNWRa0sE6qYm/J59fTYVnSwbygRUhCSkBHk3l9P8vCFvaWPH49HZIN5aiL43My4452Z11Wzh3ryVEbxzqviKM2lsffgW1yNntrEsvKKn4LfdIM5YpLYm3rBKHeCVyRsay9E9ia2ziT01i7enld3DgKiljbu/i19cgppQTU1FimtPI62jKvmsqVEMYyr4ejPJOttYK9vogrJZrH251kQ4XEJFlWN7B3ZnAWhLMsr+WO8WDe0Mq8vpU73I1laQ3LinoBLQ1yDOVzNOFzNBHQ14CQ/Ga6gurKApqq/NYGAtpqo4W08GgdJTxaRYvTvIUCAGu27UvjSKI2AAAAAElFTkSuQmCC" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQABAAIDAAAAAAAAAAAAAAAABgUHAQME/8QALRAAAQMDAwIFAgcAAAAAAAAAAQIDBAAFERITIQYxIiNBcZEHgRUkM6Kx0fD/xAAaAQABBQEAAAAAAAAAAAAAAAACAAEDBAUG/8QAHhEAAgMAAQUAAAAAAAAAAAAAAAECAxEEFBUhMTL/2gAMAwEAAhEDEQA/AEn1Pvke/s2eRGCwEvOBQV6cIx/Jqqbi+Gr7ISv9N1O2fYiu+53mLCYKJ0+GXwrdbZiFx3I91BP+FD/xyNKvsd+Q3lgugONk90dj9+fkVz/b7nyG88AKLf0G70FBp1rB8pWCR6c0gZWI8WM3js0KTXnoK7stkbLSGLged/wFrxkI1+vpngVEX3pm5tTy0hUdYbSE5S5x+4ZrdpqcI4w/Ral4s8eUFty7XFkOlOFONAFYyOcA8/GKLWiy2yxXVuY3anXZLSgtsvZIQR2IBNTyZDrDUtxCyXOfErk9x/ZrZbfzGxu+LUrSfbNT6XuljhjqPqS93dzeEZtp0J0B1wpRgfahjkCPrJlXRzfVyvQRjNNpsdkB4bSDoB05HaoOVBjbyvJR8UzQlQkj/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAvElEQVR4nGOQkJCmOmIYsoYqS+n5SJjGaSn7BSnxOwdQx1A9WbsSaa9JVjoVdVo8qZWjhkqMhqnEaJKSHs1REqMFigRl5SlXYp6gTTBBJKpuRKyhZVUaxjl2xnkOEGSS52CSj0CmBQikYqtFlKEzLXVXJaktjwehZUhoabza0jgoWgJDwabyhA0tlPJtlHKtknSqknSqlnQmiJwktAkYqiZtaCHrai3rZiXragVigEj8SE1KdyCqaIlBaygAm01EDc/v750AAAAASUVORK5CYII=" width="28" height="28" alt="" />
-                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABgcDBQgE/8QALBAAAgEDAgQEBgMAAAAAAAAAAQMCBAURAAYSITFhEyJRcQcVQYGRsXLB8f/EABcBAQEBAQAAAAAAAAAAAAAAAAQDAgX/xAAjEQACAgECBgMAAAAAAAAAAAABAgARAxMxBBIhUZGxQXHw/9oADAMBAAIRAxEAPwC0+D4XJdzuJC1tLIoXFhxwrEAR9jn740zzcZLPgjmyMYH+Z6nWfbPUVNj3FUIvg8KjqowapysmGM8AGcewPsNaAtqRVNm8sMICWfKB5yMjmdJpcGEVAab5M5B2/X7lXu1PzaytQtIdWKj4iBnBJI5wB79P80jm3mvLJR4J8SzwTiY4lGQ6gj6Htp47puNFt2IrHFrYUyixy1SBn4ZIAwCQB9fwdCaqjZO+Ab5OrdbnuPC5BbBchKPLMgepxjmOXTXP4lVanreNwY+pS9pw3HbV53Jt2zU9FBS5hCi5jpYhAnnPueZ0fWSNXT0lTROkYPWCYtiOp9fz+vbUdhfP5XR9MhY/WrpTpMTLjweUh076Y55yQfrxJoGVRR+SfO/qCd72E64UtzxeHmruK4B9VUriYYgDyhCOMDB/vS7X8BriwEy3BTLwcARQZZHqfQ9tO661DE20ygRmJwM+x0DXLdFxpqqS1yUYgZ80MnWNIMK7SoemLd5//9k=" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAACAcDBQn/xAAuEAABAwIEBAILAAAAAAAAAAABAgMEABEFBhIxCCFBUQciFDNCYXFygYKRobH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIRAxEAPwBKbUfMewidieb8QkY1jspx9qQVxjHlGOhloL8qGwPbAtz5370gHnA00tagSEAkhIufoOtBfMeep87O2L41AecjelOENItYtthY0C217AX+J71pF5NDKE52dgsdT6i44lIQXTa6iOVzbrW8qP8ADhnR7NGXp8KWlsSMOcbGpPIqQsGxI73QdvdVfpVNY5AcLDoZ9YUnTc25/g/yud06MqNJfakampLTrjbjSkkFBB67db9OlP7N8t6BlTFJUVWh9qMpaFdjbegLPu8ua+6pS3lIW4VqNzq1b04IrXCpNej+IUiOkOFibCcCgCCAUEEE/sffS3oicKjim/EdxtJ8q4Dl7/Mil3Sor//Z" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABQcDBggE/8QAKhAAAQMDAwMEAQUAAAAAAAAAAQIDBAUGEQASIRMxYQciQXGhJEJRgZH/xAAXAQEBAQEAAAAAAAAAAAAAAAAEAwEF/8QAHhEAAgICAwEBAAAAAAAAAAAAAQIAAwQhBRESQTH/2gAMAwEAAhEDEQA/AGnKkMOPhlHyeONVm7LkpNuSxGl9VySQD0mk5IB7HRSA/AuStyF01QiU+Dh16WTjrEk4DaVc7eD7+3GB4FepblNqNCh1qmv9aOEncptWFhIXyvGM44PjTDltWmv2BqxFtt8nQh2kNM1SBGmwjvYkJ3pJ4/3UDzkgPuohwg+22ooLhcABUO+PGhlnV1ip240zQP1TUbIc6ZGUKJJx+TrjVIrjAS2liAhISNoecCF48jOo5fI2qo86i8Di6b3ZX31KjbyZItOI3HnzXJbrHR6jbhCy1glsEZ4wF9vsjgglOTavNaefhyw+06SG3GFZRjB4BH2fzqf04uOoQrpYdZcG50nqBRJC8578+daPrtq0SvMqdqlPZeeSPa5jatP0oc6C1nizz8M6FOML6g40RM5Wlcc22rkiTYThLu7YpOSA4Dxg4+NMqPejzre+twm3Zav3LUUHbjA4/rS8kUdin+oEGOw46UIWHAVkE5SkKHx/OrJNjoVKcUrKlE5JJ1LLfsATcSpgxdT18n//2Q==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGgAAAQUBAAAAAAAAAAAAAAAABAEDBQYHAv/EACoQAAEDAwIFBAIDAAAAAAAAAAECAwQABRESIQYTMWFxByIzQVGBksHw/8QAFwEAAwEAAAAAAAAAAAAAAAAAAQMFAP/EABsRAQADAQEBAQAAAAAAAAAAAAEAAgMSBBEx/9oADAMBAAIRAxEAPwBONrm5b7WFQGdct1Xy46bf3Q9gtN0eas93enuRSMocBb1hSe4qYu9uelxGOTguNKS44AcjwM9fNOWHlabhBnXCW8FtBxsMAM8kjJKAs7YxjrUfSz+Sv58xPsYbuimOIlw3ASh4cxrIzk9jVhDxx7s5/Vc3ZUCdGtc63OFbgbIbLx97iNs5NCNTEIQAtl/V96BtTMF5ivQBaSiYcd4BSG3I7g3Cf94qsWy5wIvEExxlUaRLjBJeSy5sM5xkj726ZrKPWq+3OVd1RlzHkRW3HEpZbUUI26EgdTQfpO4pt6TpPyAau9G2K59LNjfnXkm48Q3BDEa0XO4hlDT0pTTjeSC2FjKCOw0b+an4rcpLKdMhtYO4KBtWTetLi2r7bYKFERmofOCfytROSf4iqnB4gu0NjkRbjJaaSdkpcOBRpjZoIxfo0+aJP//Z" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAACAMEBQYH/8QAKhAAAQIEBgEEAgMAAAAAAAAAAQIDAAQFEQYHEhMhMUEUUZGxFTJhcYH/xAAYAQADAQEAAAAAAAAAAAAAAAABAgQDBf/EABwRAAIDAQADAAAAAAAAAAAAAAABAhExAwRhsf/aAAwDAQACEQMRAD8A9Lzwx29gnC7btOdQipzTmhkqb1gAdn6+YHtbxLP1qoPzlTmFzEw6bqcUeTDSzUw7J4kwZPsTTUsXGk7qXXU8o0ELNj4uBaB2fxkg36dwlWy8tQKv74t8CB0bso5pPXR1GWeJa7hWebnJVwIk3FDfZcVbWi/33C6p+MMPz8qh9iqyq2zwDrtAZerTT5sEthA4BPiLt4j2U7aGm1JHRsISLmtK+0vEyEZP3a+UL3MmaW/l7WzTXELf9Obcjrz2O7XgKTk0H5txRJCL+BCzzulGp7LefEyCrYW243z0dxKfpRH+wYUJT+ulOn2tGunPZq0NsKsQSYyNpr3b+IjVGUMq1NDSf4ibbitPcAU//9k=" width="28" height="28" alt="" />
@@ -617,7 +617,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 9 Dec 2026, 00:03:12 (timezone Europe/Berlin) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 10 Dec 2026, 03:19:51 (timezone Europe/Berlin) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
